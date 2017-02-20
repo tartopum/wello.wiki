@@ -18,6 +18,8 @@ Le système actuel comporte cinq éléments :
 Puis -> |_______|
 ```
 
+Le ballon offre une réserve d'eau, ce qui évite d'avoir à en puiser dans le puits à chaque consommation. Allumer la pompe à chaque fois qu'on se lave les mains ne serait pas très économique.
+
 Les mano-contacts sont placés dans le ballon. Ils mesurent la pression de l'eau dans le système. Le fonctionnement est le suivant : 
 
 1. Ballon rempli (pression > 4 bars), **C2** éteint **P**
