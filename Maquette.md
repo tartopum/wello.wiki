@@ -4,7 +4,7 @@ La maquette a pour but de nous donner une idée du comportement physique du syst
 
 # Composition
 
-Le système réel à implémenter est décrit [ici](Système-à-mettre-en-place). Nous modélisons uniquement les éléments situés entre le puits (inclus) et le débimètre en sortie de cuve (inclus). En pratique, le reste existe déjà et est commandé mécaniquement via des mano-contacts.
+Le système réel à implémenter est décrit sur la page [Système à mettre en place](Système-à-mettre-en-place). Nous modélisons uniquement les éléments situés entre le puits (inclus) et le débimètre en sortie de cuve (inclus). En pratique, le reste existe déjà et est commandé mécaniquement via des mano-contacts.
 
 La maquette doit rester suffisamment petite pour limiter l'encombrement mais être à une échelle permettant de modéliser assez fidèlement la réalité.
 
