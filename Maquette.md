@@ -18,3 +18,7 @@ Capteur de hauteur d'eau | Ultrason | Bon compromis entre précision et coût
 Cuve | Bidon avec robinet | Doit être suffisamment grande pour permettre le bon fonctionnement des ultrasons et doit pouvoir se relier facilement au débimètre de sortie
 Robinet | Electrovanne ([exemple](https://www.amazon.fr/pouce-Electrovanne-Electrique-Carburants-Normalement/dp/B00R2J9HCY/ref=pd_cp_60_1?_encoding=UTF8&psc=1&refRID=FHX8EMYEGM596F2VGQCW)) | Permet de commander le robinet électroniquement, pratique pour les simulations
 
+# Schéma
+
+![](https://github.com/Vayel/wello/blob/maquette/maquette/Sch%C3%A9ma.jpg)
+
