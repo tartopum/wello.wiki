@@ -26,8 +26,10 @@ Les mano-contacts sont placés dans le ballon. Ils mesurent la pression de l'eau
 2. De l'eau est consommée, la pression descend sous 4 bars, **C2** allume **P**
 3. Le débit de consommation est supérieur à celui de production, donc le ballon se vide, la pompe fonctionne
 4. Tant que le puits n'est pas vide, **P** induit une pression supérieure à 3 bars, donc **C1** n'est pas déclenché
-5. Au moment où le puits est vide, **P** pompe dans le vide, donc la pression descend sous les 3 bars : **C1** se déclenche, éteint **P** et ouvre le réseau civil
+5. Au moment où le puits est vide, **P** pompe dans le vide et le volume contenu dans le ballon diminue avec la consommation. Au bout d'un moment, la pression descend sous les 3 bars : **C1** se déclenche, éteint **P** et ouvre le réseau civil
 6. Un minuteur est mis en route : dans X minutes, on coupe le réseau civil et revient en 4
+
+On remarquera que si le puis est vide et le ballon presque plein (ni **C1** ni **C2** n'éteignent **P**), la pompe tourne dans le vide jusqu'à ce que le ballon se vide et que **C1** s'actionne.
 
 Sous forme d'algorithme : 
 
