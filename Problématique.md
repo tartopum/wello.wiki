@@ -3,17 +3,17 @@ L'oncle agriculteur d'un membre de l'équipe puise dans un puits artésien pour 
 L'idée est alors de mettre en place un système de réservoir pour stocker de l'eau en période creuse, qu'on pourrait utiliser lors des pics de consommation. Par exemple la nuit, la consommation est faible, donc on peut remplir une cuve en même temps qu'alimenter la ferme. Ainsi, lors du lavage du matin par exemple, on a suffisamment d'eau à disposition et peut donc se passer du réseau civil. 
 
 ```
-                     _______
-             _______|       |
-            |       |~~~~~~~| <- Cuve (5000L)          
-        |~~~|~~~|   |       |
-        |   |   |   |       |                          _______
-        | Pompe |   |       |                         |       |
-Puis -> |_______|   |_______|------------ Pompe ------|~~~~~~~| <- Ballon (200L)  
-                                                      | C1 C2 | 
-                                                      |_______|-------- Ferme
-                                                                      |
-                                                                      |
+                      _______
+              _______|       |
+             |       |~~~~~~~| <- Cuve (5000L)          
+         |~~~|~~~|   |       |
+         |   |   |   |       |                          _______
+         | Pompe |   |       |                         |       |
+Puits -> |_______|   |_______|------------ Pompe ------|~~~~~~~| <- Ballon (200L)  
+                                                       | C1 C2 | 
+                                                       |_______|-------- Ferme
+                                                                       |
+                                                                       |
                                                                   Réseau civil
 ```
 
