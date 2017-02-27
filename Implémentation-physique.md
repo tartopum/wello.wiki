@@ -1,0 +1,1 @@
+Un schéma global du système à mettre en place est disponible sur la page [Problématique](Problématique).
