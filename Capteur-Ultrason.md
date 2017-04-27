@@ -7,4 +7,8 @@ La capteur utilisé est un HC-SR04, matériel déja disponible au FabLab
 
 # Fonctionnement
 
-<img src="https://github.com/Vayel/wello/blob/maquette/maquette/capteur.jpg" width="400"  />
+<img src="https://github.com/Vayel/wello/blob/maquette/maquette/capteur.jpg" width="400"  />* 
+
+Le capteur fonctionne avec deux signaux :
+* Le signal Trigger Input, qui émet une onde quand le signal est High
+* Le signal Echo Output, qui passe en High à la reception, d'une durée proportionnelle à la distance parcourue par l'onde
