@@ -1,6 +1,6 @@
 # Description
 
-Le débit en entrée de cuve et en sortie de cuve est mesuré avec un débitmètre, ce qui nous permet de connaitre la consommation d'eau et de savoir si le puits est vide. 
+Le débit en entrée de cuve et en sortie de cuve est mesuré avec un débitmètre, ce qui nous permet de connaitre la consommation d'eau et de savoir si le puits est vide. Les débitmètres utilisés sont des YF-S201, acheté par le FabLab pour notre projet
 
 [Fiche technique](https://www.gotronic.fr/art-capteur-de-debit-yfs201-18979.htm)
 
