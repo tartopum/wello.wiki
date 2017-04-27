@@ -7,4 +7,4 @@ La capteur utilisé est un HC-SR04, matériel déja disponible au FabLab
 
 # Fonctionnement
 
-<img src="https://github.com/Vayel/wello/blob/maquette/maquette/capteur.jpg" width="200"  />
+<img src="https://github.com/Vayel/wello/blob/maquette/maquette/capteur.jpg" width="300"  />
