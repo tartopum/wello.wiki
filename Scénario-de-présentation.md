@@ -2,7 +2,7 @@ Voici les différents cas d'utilisation que nous allons présenter lors de la so
 
 ## Phase 1
 
-### Situation
+#### Situation
 
 De l'eau dans la cuve, le puits est vide.
 
