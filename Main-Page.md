@@ -1,6 +1,6 @@
 Bienvenue sur le wiki du projet Wello
 
-<img src="https://github.com/Vayel/wello/blob/maquette/maquette/nom.png" width="200"  />*
+<img src="https://github.com/Vayel/wello/blob/maquette/maquette/nom.png" width="300"  />
 
 ## Présentation
 
