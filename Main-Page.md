@@ -1,5 +1,7 @@
 Bienvenue sur le wiki du projet Wello
 
+<img src="https://github.com/Vayel/wello/blob/maquette/maquette/nom.jpg" width="200"  />*
+
 ## Présentation
 
 Ce travail a été réalisé au sein du projet FabLab 2017, par l'équipe composée de Vincent Lefoulon, Léo Milhade, Alexandre Mouchet et Denis Richard.
