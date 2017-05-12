@@ -9,5 +9,5 @@ Il s'agit d'un projet personnel, qui a pour but de réaliser un système gérant
 
 [La maquette](https://github.com/Vayel/wello/wiki/Maquette)
 
-[Le système](https://github.com/Vayel/wello/wiki/Syst%C3%A8me-actuel)
+Page du système informatique à faire
 
