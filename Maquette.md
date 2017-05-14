@@ -25,4 +25,6 @@ Le tout étant contrôlé via le bus série de l'arduino par une Raspberry Pi ou
 
 # Tests
 
+Une fois terminée, la maquette a été testée : 
 
+<img src="https://github.com/Vayel/wello/blob/maquette/maquette/maquette_termin%C3%A9e.jpg" width="400"  />
