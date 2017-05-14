@@ -13,4 +13,6 @@ La carte a de nombreux signaux sur ses entrées/sorties:
 * Un signal pour chaque débitmètre
 * Des signaux de contrôle,reliés à un relais, qui gèrent la pompe et l'électrovanne
 
-De plus, la Arduino est connecté à une Rasberry Pi, par cable série. La carte communique ses informations sur le bus série, et exécute les ordres transmis par la Rasberry
+De plus, la Arduino est connecté à une Rasberry Pi, par cable série. La carte communique ses informations sur le bus série, et exécute les ordres transmis par la Rasberry.
+
+Dans le système réel, s'il s'avère que la carte n'est pas assez performante, nous pourrions nous orienter vers [Controllino](https://controllino.biz/) par exemple, ce qui nous permettrait de réutiliser notre code.
