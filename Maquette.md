@@ -2,7 +2,7 @@
 
 La maquette a laquelle nous avons [aboutit](Evolution-de-la-maquette) pour but de nous donner une idée du comportement physique du système réel ainsi que de l'implémentation électronique. 
 
-Un schéma global du système réel à mettre en place est disponible sur la page (problématique)[Problématique].
+Un schéma global du système réel à mettre en place est disponible sur la page [problématique](Problématique).
 
 # Composition
 
