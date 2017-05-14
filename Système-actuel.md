@@ -2,7 +2,7 @@ Cette page présente le système en place à l'heure où ces lignes sont écrite
 
 Le système actuel comporte cinq éléments : 
 
-* Le puits
+* [Le puits](Le-puits)
 * Un ballon d'eau (200 L)
 * Une pompe **P** acheminant l'eau du puits vers le ballon
 * Un mano-contact **C1** se déclenchant à 3 bars
