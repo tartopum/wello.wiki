@@ -14,8 +14,9 @@ Le système actuel comporte cinq éléments :
             |       |~~~~~~~| <- Ballon
         |~~~|~~~|   | C1 C2 |    
         |   |   |   |_______|---- Ferme                  
-        | Pompe |
-Puit -> |_______|
+        | Pompe |              |
+Puit -> |_______|              |
+                          Réseau civil
 ```
 
 Le ballon offre une réserve d'eau, ce qui évite d'avoir à en puiser dans le puits à chaque consommation. Allumer la pompe à chaque fois qu'on se lave les mains ne serait pas très économique.
