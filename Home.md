@@ -11,5 +11,5 @@ Il s'agit d'un projet personnel, qui a pour but de réaliser un système gérant
 
 [La maquette](https://github.com/Vayel/wello/wiki/Maquette)
 
-Page du système informatique à faire
+[https://github.com/Vayel/wello/wiki/Sc%C3%A9nario-de-pr%C3%A9sentation](Scénario de présentation)
 
