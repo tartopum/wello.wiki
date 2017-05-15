@@ -8,7 +8,7 @@ Etant nocive dans le domaine électronique, nous avons fait différents tests po
 
 # Phase 3 : Création de la maquette et Implémentation
 
-
+Cette phase a été plus longue que prévu. Nous avons commencé par implémenter le programme de base mais nous avons rapidement compris que sans la maquette il nous serait difficile de tester et de vérifier notre code. C'est pour cela que nous avons basculé sur l'élaboration de la maquette complète. Cependant, elle a nécessité plusieurs personnes du groupe pour la mettre en place, ralentissant considérablement le développement du programme. De plus, la maquette fût terminée seulement 2 semaines avant la fin du projet.
 
 # Problèmes / Difficultés rencontrés
 
