@@ -32,7 +32,7 @@ Le puits se remplit, le système parvient à pomper de l'eau et remplir la cuve.
 
 #### Situation
 
-On prélève de l'eau dans la cuve, jusqu’à un nouvel appel au réseau civil
+On prélève de l'eau dans la cuve, jusqu’à un nouvel appel au réseau civil.
 
 #### Propriétés mises en avant
 
