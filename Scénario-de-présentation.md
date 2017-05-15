@@ -10,9 +10,7 @@ Configuration du système via l'interface web (paramètres de la cuve...)
 
 #### Situation
 
-De l'eau dans la cuve, le puits est vide.
-
-On utilise l'eau de la cuve, elle se vide, le système fait appel au réseau civil.
+Les deux cuves sont vides. Le système fait appel au réseau d'eau civil.
 
 #### Propriétés mises en avant
 
@@ -29,6 +27,16 @@ Le puits se remplit, le système parvient à pomper de l'eau et remplir la cuve.
 
 * Maintient de la pompe quand elle puise de l'eau
 * Arrêt de la pompe si la cuve est pleine
+
+### Phase 3
+
+#### Situation
+
+On prélève de l'eau dans la cuve, jusqu’à un nouvel appel au réseau civil
+
+#### Propriétés mises en avant
+
+* Basculement sur le réseau civil
 
 ## Exploitation des résultats
 
