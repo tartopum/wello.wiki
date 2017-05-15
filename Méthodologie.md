@@ -10,6 +10,8 @@ Etant nocive dans le domaine électronique, nous avons fait différents tests po
 
 
 
+# Problèmes / Difficultés rencontrés
+
 
 
 
