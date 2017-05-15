@@ -12,7 +12,9 @@ Cette phase a été plus longue que prévu. Nous avons commencé par implémente
 
 # Problèmes / Difficultés rencontrés
 
-
+* Problèmes d'emploi du temps
+* Montage électronique en début de séance (perte de temps)
+* Dimensionnement de l'électrovanne
 
 
 
